@@ -1,0 +1,128 @@
+Bundled license information:
+
+react/cjs/react.production.min.js:
+  /**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+scheduler/cjs/scheduler.production.min.js:
+  /**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+react-dom/cjs/react-dom.production.min.js:
+  /**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   */
+
+lucide-react/dist/esm/shared/src/utils.js:
+lucide-react/dist/esm/defaultAttributes.js:
+lucide-react/dist/esm/Icon.js:
+lucide-react/dist/esm/createLucideIcon.js:
+lucide-react/dist/esm/icons/archive.js:
+lucide-react/dist/esm/icons/arrow-down-right.js:
+lucide-react/dist/esm/icons/arrow-right.js:
+lucide-react/dist/esm/icons/arrow-up-right.js:
+lucide-react/dist/esm/icons/badge-check.js:
+lucide-react/dist/esm/icons/book-open.js:
+lucide-react/dist/esm/icons/bookmark-check.js:
+lucide-react/dist/esm/icons/bookmark.js:
+lucide-react/dist/esm/icons/brain.js:
+lucide-react/dist/esm/icons/briefcase-business.js:
+lucide-react/dist/esm/icons/chart-column-increasing.js:
+lucide-react/dist/esm/icons/chart-no-axes-combined.js:
+lucide-react/dist/esm/icons/check.js:
+lucide-react/dist/esm/icons/chevron-left.js:
+lucide-react/dist/esm/icons/chevron-right.js:
+lucide-react/dist/esm/icons/circle-alert.js:
+lucide-react/dist/esm/icons/circle-check.js:
+lucide-react/dist/esm/icons/circle-help.js:
+lucide-react/dist/esm/icons/cloud-upload.js:
+lucide-react/dist/esm/icons/copy.js:
+lucide-react/dist/esm/icons/download.js:
+lucide-react/dist/esm/icons/eye-off.js:
+lucide-react/dist/esm/icons/eye.js:
+lucide-react/dist/esm/icons/file-chart-column.js:
+lucide-react/dist/esm/icons/file-check-2.js:
+lucide-react/dist/esm/icons/file-input.js:
+lucide-react/dist/esm/icons/file-pen-line.js:
+lucide-react/dist/esm/icons/file-plus-2.js:
+lucide-react/dist/esm/icons/file-text.js:
+lucide-react/dist/esm/icons/files.js:
+lucide-react/dist/esm/icons/folder-kanban.js:
+lucide-react/dist/esm/icons/folder-open.js:
+lucide-react/dist/esm/icons/git-compare-arrows.js:
+lucide-react/dist/esm/icons/git-compare.js:
+lucide-react/dist/esm/icons/graduation-cap.js:
+lucide-react/dist/esm/icons/hard-drive.js:
+lucide-react/dist/esm/icons/highlighter.js:
+lucide-react/dist/esm/icons/history.js:
+lucide-react/dist/esm/icons/info.js:
+lucide-react/dist/esm/icons/key-round.js:
+lucide-react/dist/esm/icons/layout-dashboard.js:
+lucide-react/dist/esm/icons/lightbulb.js:
+lucide-react/dist/esm/icons/list-checks.js:
+lucide-react/dist/esm/icons/lock-keyhole.js:
+lucide-react/dist/esm/icons/log-out.js:
+lucide-react/dist/esm/icons/messages-square.js:
+lucide-react/dist/esm/icons/minus.js:
+lucide-react/dist/esm/icons/monitor.js:
+lucide-react/dist/esm/icons/moon.js:
+lucide-react/dist/esm/icons/pencil-line.js:
+lucide-react/dist/esm/icons/pencil.js:
+lucide-react/dist/esm/icons/plus.js:
+lucide-react/dist/esm/icons/rotate-ccw.js:
+lucide-react/dist/esm/icons/save.js:
+lucide-react/dist/esm/icons/scan-line.js:
+lucide-react/dist/esm/icons/search.js:
+lucide-react/dist/esm/icons/shield-check.js:
+lucide-react/dist/esm/icons/sparkle.js:
+lucide-react/dist/esm/icons/sparkles.js:
+lucide-react/dist/esm/icons/sun.js:
+lucide-react/dist/esm/icons/telescope.js:
+lucide-react/dist/esm/icons/trash-2.js:
+lucide-react/dist/esm/icons/user-round-plus.js:
+lucide-react/dist/esm/icons/user-round.js:
+lucide-react/dist/esm/icons/x.js:
+lucide-react/dist/esm/lucide-react.js:
+  /**
+   * @license lucide-react v0.468.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
+
+@kurkle/color/dist/color.esm.js:
+  /*!
+   * @kurkle/color v0.3.4
+   * https://github.com/kurkle/color#readme
+   * (c) 2024 Jukka Kurkela
+   * Released under the MIT License
+   */
+
+chart.js/dist/chunks/helpers.segment.js:
+chart.js/dist/chart.js:
+  /*!
+   * Chart.js v4.4.7
+   * https://www.chartjs.org
+   * (c) 2024 Chart.js Contributors
+   * Released under the MIT License
+   */

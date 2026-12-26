@@ -1,0 +1,3 @@
+Data Science Intern
+
+Use Python, SQL, Pandas and NumPy to analyze customer data. Build machine learning models with scikit-learn and present insights in Power BI. Collaborate using Git. Experience with Excel and Docker is a plus.

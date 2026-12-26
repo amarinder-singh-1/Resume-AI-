@@ -1,0 +1,19 @@
+Maya Kapoor
+Data Science Student • Chandigarh
+maya@example.com
+
+EDUCATION
+B.Tech in Computer Science | 2025–2029
+
+PROJECTS
+Campus Energy Dashboard
+• Cleaned 12,000 readings using Python and Pandas.
+• Built SQL queries and Power BI charts to track energy use across 6 buildings.
+• Verified monthly totals using Excel pivot tables.
+
+Demand Forecasting
+• Trained a machine learning model with scikit-learn and NumPy.
+• Reduced forecast error by 14% against a seasonal baseline.
+
+SKILLS
+Python, SQL, Pandas, NumPy, Power BI, Git

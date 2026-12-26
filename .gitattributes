@@ -1,0 +1,18 @@
+* text=auto
+*.bat text eol=crlf
+*.py text eol=lf
+*.jsx text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+models/tokenizer.json -text
+*.onnx binary
+*.mp4 binary
+*.woff2 binary
+*.png binary
+*.docx binary
+*.pdf binary

@@ -1,0 +1,1145 @@
+{
+  "groups": {
+    "Python": "Programming",
+    "Java": "Programming",
+    "JavaScript": "Programming",
+    "TypeScript": "Programming",
+    "C++": "Programming",
+    "C#": "Programming",
+    "Rust": "Programming",
+    "Golang": "Programming",
+    "Kotlin": "Programming",
+    "Swift": "Programming",
+    "Bash": "Programming",
+    "Data Structures": "Programming",
+    "Algorithms": "Programming",
+    "OOP": "Programming",
+    "HTML": "Web & mobile",
+    "CSS": "Web & mobile",
+    "React": "Web & mobile",
+    "Angular": "Web & mobile",
+    "Vue": "Web & mobile",
+    "Node.js": "Web & mobile",
+    "Next.js": "Web & mobile",
+    "Express": "Web & mobile",
+    "Spring Boot": "Web & mobile",
+    "Django": "Web & mobile",
+    "Flask": "Web & mobile",
+    "FastAPI": "Web & mobile",
+    "REST API": "Web & mobile",
+    "GraphQL": "Web & mobile",
+    "Flutter": "Web & mobile",
+    "Tailwind CSS": "Web & mobile",
+    "Bootstrap": "Web & mobile",
+    "SQL": "Data & analytics",
+    "MySQL": "Data & analytics",
+    "PostgreSQL": "Data & analytics",
+    "MongoDB": "Data & analytics",
+    "SQLite": "Data & analytics",
+    "Redis": "Data & analytics",
+    "Pandas": "Data & analytics",
+    "NumPy": "Data & analytics",
+    "Matplotlib": "Data & analytics",
+    "Seaborn": "Data & analytics",
+    "Power BI": "Data & analytics",
+    "Tableau": "Data & analytics",
+    "Excel": "Data & analytics",
+    "Statistics": "Data & analytics",
+    "Data Analysis": "Data & analytics",
+    "Data Visualization": "Data & analytics",
+    "Spark": "Data & analytics",
+    "Hadoop": "Data & analytics",
+    "ETL": "Data & analytics",
+    "Airflow": "Data & analytics",
+    "Kafka": "Data & analytics",
+    "Snowflake": "Data & analytics",
+    "DBMS": "Data & analytics",
+    "Scikit-learn": "AI & ML",
+    "TensorFlow": "AI & ML",
+    "PyTorch": "AI & ML",
+    "Keras": "AI & ML",
+    "Machine Learning": "AI & ML",
+    "Deep Learning": "AI & ML",
+    "Computer Vision": "AI & ML",
+    "NLP": "AI & ML",
+    "AI": "AI & ML",
+    "LLM": "AI & ML",
+    "RAG": "AI & ML",
+    "OpenCV": "AI & ML",
+    "Git": "Tools & cloud",
+    "GitHub": "Tools & cloud",
+    "Linux": "Tools & cloud",
+    "Docker": "Tools & cloud",
+    "Kubernetes": "Tools & cloud",
+    "AWS": "Tools & cloud",
+    "Azure": "Tools & cloud",
+    "GCP": "Tools & cloud",
+    "CI/CD": "Tools & cloud",
+    "Jenkins": "Tools & cloud",
+    "Terraform": "Tools & cloud",
+    "Selenium": "Tools & cloud",
+    "Jira": "Tools & cloud",
+    "Figma": "Tools & cloud",
+    "Agile": "Business & people",
+    "Scrum": "Business & people",
+    "Communication": "Business & people",
+    "Leadership": "Business & people",
+    "Teamwork": "Business & people",
+    "Project Management": "Business & people",
+    "Salesforce": "Business & people",
+    "Marketing": "Business & people",
+    "Accounting": "Business & people",
+    "Financial Modeling": "Business & people"
+  },
+  "aliases": {
+    "React": [
+      "react.js",
+      "reactjs"
+    ],
+    "JavaScript": [
+      "js"
+    ],
+    "Node.js": [
+      "nodejs"
+    ],
+    "Vue": [
+      "vue.js"
+    ],
+    "Next.js": [
+      "nextjs"
+    ],
+    "Express": [
+      "express.js"
+    ],
+    "Scikit-learn": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "PostgreSQL": [
+      "postgres"
+    ],
+    "Machine Learning": [
+      "ml"
+    ],
+    "AI": [
+      "artificial intelligence"
+    ],
+    "NLP": [
+      "natural language processing"
+    ],
+    "Power BI": [
+      "powerbi"
+    ],
+    "LLM": [
+      "llms",
+      "large language models"
+    ],
+    "REST API": [
+      "rest apis",
+      "restful api",
+      "restful apis"
+    ],
+    "AWS": [
+      "amazon web services"
+    ],
+    "GCP": [
+      "google cloud"
+    ],
+    "Spark": [
+      "pyspark"
+    ],
+    "Kubernetes": [
+      "k8s"
+    ],
+    "Tailwind CSS": [
+      "tailwind"
+    ],
+    "C#": [
+      "c sharp"
+    ]
+  },
+  "roles": {
+    "Data analyst": "Excel|SQL|Python|Pandas|Power BI|Data Visualization",
+    "Machine learning engineer": "Python|NumPy|Scikit-learn|Machine Learning|Git|Docker",
+    "Data scientist": "Python|Pandas|Statistics|SQL|Machine Learning|Scikit-learn",
+    "Data engineer": "SQL|Python|ETL|Spark|Airflow|Kafka",
+    "NLP developer": "Python|NLP|PyTorch|LLM|RAG|Git",
+    "Computer vision developer": "Python|Computer Vision|OpenCV|Deep Learning|PyTorch|NumPy",
+    "Frontend developer": "HTML|CSS|JavaScript|React|TypeScript|Git",
+    "Backend developer": "Python|SQL|FastAPI|REST API|PostgreSQL|Docker",
+    "Java developer": "Java|Spring Boot|SQL|OOP|REST API|Git",
+    "Full-stack developer": "JavaScript|React|Node.js|Express|MongoDB|Git",
+    "Mobile developer": "Flutter|Kotlin|Swift|REST API|Git|Figma",
+    "DevOps engineer": "Linux|Git|Docker|Kubernetes|CI/CD|AWS",
+    "Test automation engineer": "Selenium|Python|Java|CI/CD|Jira|Git",
+    "Business analyst": "Excel|SQL|Tableau|Power BI|Communication|Project Management",
+    "Project coordinator": "Communication|Leadership|Project Management|Jira|Agile|Teamwork",
+    "Financial analyst": "Excel|Accounting|Financial Modeling|Power BI|SQL|Communication",
+    "Systems developer": "C++|Rust|Linux|Algorithms|Data Structures|Git"
+  },
+  "projects": {
+    "Excel": [
+      "Campus sales workbook",
+      "tables, SUMIFS and pivot tables",
+      "Turn 30 fictional canteen orders into a workbook with daily revenue, best sellers and a filterable chart.",
+      "Recalculate one day's total by hand. Add a new order, refresh the pivot and check the change."
+    ],
+    "Docker": [
+      "Portable analytics service",
+      "Dockerfiles, images and port mapping",
+      "Package a small CSV summary API in a container with a health endpoint and a sample request.",
+      "Rebuild from a clean directory and verify that a sample file returns the same row count on both runs."
+    ],
+    "Git": [
+      "Collaborative issue tracker",
+      "branches, commits, merges and pull requests",
+      "Build a small issue tracker and deliver its search and status filters on separate branches.",
+      "Reproduce and resolve a merge conflict, then verify both filters against the same example."
+    ],
+    "GitHub": [
+      "Collaborative issue tracker",
+      "branches, commits, merges and pull requests",
+      "Build a small issue tracker and deliver its search and status filters on separate branches.",
+      "Reproduce and resolve a merge conflict, then verify both filters against the same example."
+    ],
+    "SQL": [
+      "Canteen order database",
+      "keys, joins and GROUP BY",
+      "Create orders, customers and products tables. Report daily revenue and customers with no orders.",
+      "Check a customer with zero orders, duplicate products and an order containing two items."
+    ],
+    "SQLite": [
+      "Canteen order database",
+      "keys, joins and GROUP BY",
+      "Create orders, customers and products tables. Report daily revenue and customers with no orders.",
+      "Check a customer with zero orders, duplicate products and an order containing two items."
+    ],
+    "MySQL": [
+      "Canteen order database",
+      "keys, joins and GROUP BY",
+      "Create orders, customers and products tables. Report daily revenue and customers with no orders.",
+      "Check a customer with zero orders, duplicate products and an order containing two items."
+    ],
+    "PostgreSQL": [
+      "Canteen order database",
+      "keys, joins and GROUP BY",
+      "Create orders, customers and products tables. Report daily revenue and customers with no orders.",
+      "Check a customer with zero orders, duplicate products and an order containing two items."
+    ],
+    "DBMS": [
+      "Canteen order database",
+      "keys, joins and GROUP BY",
+      "Create orders, customers and products tables. Report daily revenue and customers with no orders.",
+      "Check a customer with zero orders, duplicate products and an order containing two items."
+    ],
+    "Power BI": [
+      "Energy use dashboard",
+      "aggregation, filtering and chart selection",
+      "Compare hourly energy readings for three campus buildings and flag the peak hour.",
+      "Cross-check the peak and daily totals against the original table. Add a missing reading."
+    ],
+    "Tableau": [
+      "Energy use dashboard",
+      "aggregation, filtering and chart selection",
+      "Compare hourly energy readings for three campus buildings and flag the peak hour.",
+      "Cross-check the peak and daily totals against the original table. Add a missing reading."
+    ],
+    "Data Visualization": [
+      "Energy use dashboard",
+      "aggregation, filtering and chart selection",
+      "Compare hourly energy readings for three campus buildings and flag the peak hour.",
+      "Cross-check the peak and daily totals against the original table. Add a missing reading."
+    ],
+    "Matplotlib": [
+      "Energy use dashboard",
+      "aggregation, filtering and chart selection",
+      "Compare hourly energy readings for three campus buildings and flag the peak hour.",
+      "Cross-check the peak and daily totals against the original table. Add a missing reading."
+    ],
+    "Seaborn": [
+      "Energy use dashboard",
+      "aggregation, filtering and chart selection",
+      "Compare hourly energy readings for three campus buildings and flag the peak hour.",
+      "Cross-check the peak and daily totals against the original table. Add a missing reading."
+    ],
+    "Python": [
+      "Delivery delay analyzer",
+      "grouping, missing values and percentiles",
+      "Calculate median delivery delay for each courier and highlight the largest outliers in a sample dataset.",
+      "Check the median by hand for one group. Test empty records and on-time deliveries."
+    ],
+    "NumPy": [
+      "Delivery delay analyzer",
+      "grouping, missing values and percentiles",
+      "Calculate median delivery delay for each courier and highlight the largest outliers in a sample dataset.",
+      "Check the median by hand for one group. Test empty records and on-time deliveries."
+    ],
+    "Pandas": [
+      "Delivery delay analyzer",
+      "grouping, missing values and percentiles",
+      "Calculate median delivery delay for each courier and highlight the largest outliers in a sample dataset.",
+      "Check the median by hand for one group. Test empty records and on-time deliveries."
+    ],
+    "Data Analysis": [
+      "Delivery delay analyzer",
+      "grouping, missing values and percentiles",
+      "Calculate median delivery delay for each courier and highlight the largest outliers in a sample dataset.",
+      "Check the median by hand for one group. Test empty records and on-time deliveries."
+    ],
+    "Statistics": [
+      "Delivery delay analyzer",
+      "grouping, missing values and percentiles",
+      "Calculate median delivery delay for each courier and highlight the largest outliers in a sample dataset.",
+      "Check the median by hand for one group. Test empty records and on-time deliveries."
+    ],
+    "ETL": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "Spark": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "Hadoop": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "Airflow": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "Kafka": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "Snowflake": [
+      "Daily sales pipeline",
+      "ingestion, transformation and repeatable loads",
+      "Collect two days of orders, standardize their fields and produce a daily sales summary.",
+      "Rerun the same input and verify the totals stay fixed. Quarantine a malformed record."
+    ],
+    "MongoDB": [
+      "Product lookup service",
+      "document keys, lookups and updates",
+      "Store a searchable sample inventory with stock counts and a product lookup endpoint.",
+      "Check a missing ID, a stock change and two products with the same name."
+    ],
+    "Redis": [
+      "Product lookup service",
+      "document keys, lookups and updates",
+      "Store a searchable sample inventory with stock counts and a product lookup endpoint.",
+      "Check a missing ID, a stock change and two products with the same name."
+    ],
+    "React": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Angular": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Vue": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "HTML": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "CSS": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "JavaScript": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "TypeScript": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Next.js": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Bootstrap": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Tailwind CSS": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "Figma": [
+      "Internship explorer",
+      "responsive components, forms and accessibility",
+      "Build an internship directory with text search, location filters and an empty state using mock data.",
+      "Try a keyboard-only search and inspect the results at phone and desktop widths."
+    ],
+    "FastAPI": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Django": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Flask": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Express": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Node.js": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "GraphQL": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "REST API": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Spring Boot": [
+      "Campus events API",
+      "routes, validation and error responses",
+      "Implement event search, registration and a capacity check for a fictional college festival.",
+      "Test unknown events, duplicate signups and the last available seat."
+    ],
+    "Flutter": [
+      "Study timer",
+      "screen state and local persistence",
+      "Build a timer with pause, reset and a daily count of completed sessions.",
+      "Close and reopen it, then check a paused session and a fresh day."
+    ],
+    "Kotlin": [
+      "Study timer",
+      "screen state and local persistence",
+      "Build a timer with pause, reset and a daily count of completed sessions.",
+      "Close and reopen it, then check a paused session and a fresh day."
+    ],
+    "Swift": [
+      "Study timer",
+      "screen state and local persistence",
+      "Build a timer with pause, reset and a daily count of completed sessions.",
+      "Close and reopen it, then check a paused session and a fresh day."
+    ],
+    "Machine Learning": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "AI": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "Scikit-learn": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "TensorFlow": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "PyTorch": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "Deep Learning": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "Keras": [
+      "Demand forecasting benchmark",
+      "training splits, baselines and error metrics",
+      "Predict next-day canteen demand from past orders and compare with a last-day baseline.",
+      "Use a later date range for testing and report mean absolute error for both methods."
+    ],
+    "Computer Vision": [
+      "Shape counter",
+      "image filtering and connected components",
+      "Generate pictures with circles and rectangles, then count each shape and draw bounding boxes.",
+      "Check exact counts against ten labeled images with different lighting and overlap."
+    ],
+    "OpenCV": [
+      "Shape counter",
+      "image filtering and connected components",
+      "Generate pictures with circles and rectangles, then count each shape and draw bounding boxes.",
+      "Check exact counts against ten labeled images with different lighting and overlap."
+    ],
+    "NLP": [
+      "Course handbook search",
+      "text chunking, retrieval and ranking",
+      "Return the three most relevant handbook passages for a student question and show their section names.",
+      "Write ten questions with expected sections and count how often the answer appears in the top three."
+    ],
+    "LLM": [
+      "Course handbook search",
+      "text chunking, retrieval and ranking",
+      "Return the three most relevant handbook passages for a student question and show their section names.",
+      "Write ten questions with expected sections and count how often the answer appears in the top three."
+    ],
+    "RAG": [
+      "Course handbook search",
+      "text chunking, retrieval and ranking",
+      "Return the three most relevant handbook passages for a student question and show their section names.",
+      "Write ten questions with expected sections and count how often the answer appears in the top three."
+    ],
+    "AWS": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Azure": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "GCP": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Kubernetes": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Terraform": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Jenkins": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "CI/CD": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Linux": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Bash": [
+      "Reproducible service deployment",
+      "configuration, logs and health checks",
+      "Create a local deployment or dry run for a small web service with repeatable tests and configuration.",
+      "Demonstrate a failed check and recovery. Keep secrets out of the repository."
+    ],
+    "Selenium": [
+      "Signup regression suite",
+      "selectors, waits and form assertions",
+      "Create a local signup form and automate five valid and invalid submissions.",
+      "Run the suite twice, then deliberately break one field and confirm that its test fails."
+    ],
+    "Communication": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Leadership": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Project Management": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Jira": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Scrum": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Teamwork": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Agile": [
+      "Student event sprint",
+      "prioritization, milestones and handoffs",
+      "Plan a sample workshop with a task board, a dependency map and a brief stakeholder update.",
+      "Simulate a venue delay. Update the owners, dates and communication plan."
+    ],
+    "Marketing": [
+      "Sales scenario report",
+      "pipeline stages, cost assumptions and forecasts",
+      "Use fictional orders to compare a base sales plan with a discount campaign.",
+      "Reconcile revenue and cost totals. Change the discount and explain the effect on profit."
+    ],
+    "Salesforce": [
+      "Sales scenario report",
+      "pipeline stages, cost assumptions and forecasts",
+      "Use fictional orders to compare a base sales plan with a discount campaign.",
+      "Reconcile revenue and cost totals. Change the discount and explain the effect on profit."
+    ],
+    "Accounting": [
+      "Sales scenario report",
+      "pipeline stages, cost assumptions and forecasts",
+      "Use fictional orders to compare a base sales plan with a discount campaign.",
+      "Reconcile revenue and cost totals. Change the discount and explain the effect on profit."
+    ],
+    "Financial Modeling": [
+      "Sales scenario report",
+      "pipeline stages, cost assumptions and forecasts",
+      "Use fictional orders to compare a base sales plan with a discount campaign.",
+      "Reconcile revenue and cost totals. Change the discount and explain the effect on profit."
+    ],
+    "Java": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "C++": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "C#": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "Rust": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "Golang": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "Data Structures": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "Algorithms": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ],
+    "OOP": [
+      "Library waitlist manager",
+      "queues, maps and input validation",
+      "Build a book reservation system with checkout, returns and a first-come waitlist.",
+      "Test repeated requests, an empty queue and a return with multiple people waiting."
+    ]
+  },
+  "stop": [
+    "a",
+    "about",
+    "above",
+    "across",
+    "after",
+    "afterwards",
+    "again",
+    "against",
+    "all",
+    "almost",
+    "alone",
+    "along",
+    "already",
+    "also",
+    "although",
+    "always",
+    "am",
+    "among",
+    "amongst",
+    "amoungst",
+    "amount",
+    "an",
+    "and",
+    "another",
+    "any",
+    "anyhow",
+    "anyone",
+    "anything",
+    "anyway",
+    "anywhere",
+    "are",
+    "around",
+    "as",
+    "at",
+    "back",
+    "be",
+    "became",
+    "because",
+    "become",
+    "becomes",
+    "becoming",
+    "been",
+    "before",
+    "beforehand",
+    "behind",
+    "being",
+    "below",
+    "beside",
+    "besides",
+    "between",
+    "beyond",
+    "bill",
+    "both",
+    "bottom",
+    "but",
+    "by",
+    "call",
+    "can",
+    "cannot",
+    "cant",
+    "co",
+    "con",
+    "could",
+    "couldnt",
+    "cry",
+    "de",
+    "describe",
+    "detail",
+    "do",
+    "done",
+    "down",
+    "due",
+    "during",
+    "each",
+    "eg",
+    "eight",
+    "either",
+    "eleven",
+    "else",
+    "elsewhere",
+    "empty",
+    "enough",
+    "etc",
+    "even",
+    "ever",
+    "every",
+    "everyone",
+    "everything",
+    "everywhere",
+    "except",
+    "few",
+    "fifteen",
+    "fifty",
+    "fill",
+    "find",
+    "fire",
+    "first",
+    "five",
+    "for",
+    "former",
+    "formerly",
+    "forty",
+    "found",
+    "four",
+    "from",
+    "front",
+    "full",
+    "further",
+    "get",
+    "give",
+    "go",
+    "had",
+    "has",
+    "hasnt",
+    "have",
+    "he",
+    "hence",
+    "her",
+    "here",
+    "hereafter",
+    "hereby",
+    "herein",
+    "hereupon",
+    "hers",
+    "herself",
+    "him",
+    "himself",
+    "his",
+    "how",
+    "however",
+    "hundred",
+    "i",
+    "ie",
+    "if",
+    "in",
+    "inc",
+    "indeed",
+    "interest",
+    "into",
+    "is",
+    "it",
+    "its",
+    "itself",
+    "keep",
+    "last",
+    "latter",
+    "latterly",
+    "least",
+    "less",
+    "ltd",
+    "made",
+    "many",
+    "may",
+    "me",
+    "meanwhile",
+    "might",
+    "mill",
+    "mine",
+    "more",
+    "moreover",
+    "most",
+    "mostly",
+    "move",
+    "much",
+    "must",
+    "my",
+    "myself",
+    "name",
+    "namely",
+    "neither",
+    "never",
+    "nevertheless",
+    "next",
+    "nine",
+    "no",
+    "nobody",
+    "none",
+    "noone",
+    "nor",
+    "not",
+    "nothing",
+    "now",
+    "nowhere",
+    "of",
+    "off",
+    "often",
+    "on",
+    "once",
+    "one",
+    "only",
+    "onto",
+    "or",
+    "other",
+    "others",
+    "otherwise",
+    "our",
+    "ours",
+    "ourselves",
+    "out",
+    "over",
+    "own",
+    "part",
+    "per",
+    "perhaps",
+    "please",
+    "put",
+    "rather",
+    "re",
+    "same",
+    "see",
+    "seem",
+    "seemed",
+    "seeming",
+    "seems",
+    "serious",
+    "several",
+    "she",
+    "should",
+    "show",
+    "side",
+    "since",
+    "sincere",
+    "six",
+    "sixty",
+    "so",
+    "some",
+    "somehow",
+    "someone",
+    "something",
+    "sometime",
+    "sometimes",
+    "somewhere",
+    "still",
+    "such",
+    "system",
+    "take",
+    "ten",
+    "than",
+    "that",
+    "the",
+    "their",
+    "them",
+    "themselves",
+    "then",
+    "thence",
+    "there",
+    "thereafter",
+    "thereby",
+    "therefore",
+    "therein",
+    "thereupon",
+    "these",
+    "they",
+    "thick",
+    "thin",
+    "third",
+    "this",
+    "those",
+    "though",
+    "three",
+    "through",
+    "throughout",
+    "thru",
+    "thus",
+    "to",
+    "together",
+    "too",
+    "top",
+    "toward",
+    "towards",
+    "twelve",
+    "twenty",
+    "two",
+    "un",
+    "under",
+    "until",
+    "up",
+    "upon",
+    "us",
+    "very",
+    "via",
+    "was",
+    "we",
+    "well",
+    "were",
+    "what",
+    "whatever",
+    "when",
+    "whence",
+    "whenever",
+    "where",
+    "whereafter",
+    "whereas",
+    "whereby",
+    "wherein",
+    "whereupon",
+    "wherever",
+    "whether",
+    "which",
+    "while",
+    "whither",
+    "who",
+    "whoever",
+    "whole",
+    "whom",
+    "whose",
+    "why",
+    "will",
+    "with",
+    "within",
+    "without",
+    "would",
+    "yet",
+    "you",
+    "your",
+    "yours",
+    "yourself",
+    "yourselves"
+  ],
+  "fixes": {
+    "devloped": "developed",
+    "developd": "developed",
+    "develped": "developed",
+    "managment": "management",
+    "recieved": "received",
+    "dashbord": "dashboard",
+    "databse": "database",
+    "analysys": "analysis",
+    "resposible": "responsible",
+    "sucessfully": "successfully",
+    "succesfully": "successfully",
+    "implimented": "implemented",
+    "deployeded": "deployed",
+    "efficent": "efficient",
+    "experiance": "experience",
+    "improvment": "improvement",
+    "acheived": "achieved",
+    "soluton": "solution",
+    "algoritm": "algorithm",
+    "accomodate": "accommodate",
+    "teh": "the",
+    "knowlege": "knowledge",
+    "enviroment": "environment",
+    "comunication": "communication",
+    "aplication": "application",
+    "projet": "project",
+    "appliation": "application"
+  },
+  "base": {
+    "built": "build",
+    "created": "create",
+    "developed": "develop",
+    "designed": "design",
+    "implemented": "implement",
+    "maintained": "maintain",
+    "managed": "manage",
+    "trained": "train",
+    "analyzed": "analyze",
+    "analysed": "analyse",
+    "automated": "automate",
+    "tested": "test",
+    "wrote": "write",
+    "organized": "organize",
+    "integrated": "integrate",
+    "optimized": "optimize",
+    "cleaned": "clean",
+    "improved": "improve",
+    "reduced": "reduce",
+    "increased": "increase",
+    "delivered": "deliver",
+    "led": "lead",
+    "supported": "support",
+    "deployed": "deploy",
+    "tracked": "track",
+    "processed": "process",
+    "used": "use",
+    "evaluated": "evaluate",
+    "prepared": "prepare",
+    "collaborated": "collaborate",
+    "updated": "update",
+    "documented": "document",
+    "worked": "work"
+  },
+  "past": {
+    "building": "Built",
+    "creating": "Created",
+    "developing": "Developed",
+    "designing": "Designed",
+    "implementing": "Implemented",
+    "maintaining": "Maintained",
+    "managing": "Managed",
+    "training": "Trained",
+    "analyzing": "Analyzed",
+    "analysing": "Analysed",
+    "automating": "Automated",
+    "testing": "Tested",
+    "writing": "Wrote",
+    "organizing": "Organized",
+    "integrating": "Integrated",
+    "optimizing": "Optimized",
+    "cleaning": "Cleaned",
+    "improving": "Improved",
+    "reducing": "Reduced",
+    "increasing": "Increased",
+    "delivering": "Delivered",
+    "leading": "Led",
+    "supporting": "Supported",
+    "deploying": "Deployed",
+    "tracking": "Tracked",
+    "processing": "Processed",
+    "using": "Used",
+    "evaluating": "Evaluated",
+    "preparing": "Prepared",
+    "collaborating": "Collaborated",
+    "updating": "Updated",
+    "documenting": "Documented",
+    "working": "Worked"
+  },
+  "sample": {
+    "resume": "Maya Kapoor\nData Science Student • Chandigarh\nmaya@example.com\n\nEDUCATION\nB.Tech in Computer Science | 2025–2029\n\nPROJECTS\nCampus Energy Dashboard\n• Cleaned 12,000 readings using Python and Pandas.\n• Built SQL queries and Power BI charts to track energy use across 6 buildings.\n\nDemand Forecasting\n• Trained a machine learning model with scikit-learn and NumPy.\n• Reduced forecast error by 14% against a seasonal baseline.\n\nSKILLS\nPython, SQL, Pandas, NumPy, Power BI, Git\n",
+    "role": "Data Science Intern\n\nUse Python, SQL, Pandas and NumPy to analyze customer data. Build machine learning models with scikit-learn and present insights in Power BI. Collaborate using Git. Experience with Excel and Docker is a plus.\n"
+  }
+}

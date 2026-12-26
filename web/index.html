@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare a resume with a job description, check your evidence and plan your next draft."
+    />
+    <title>ResumeIQ · Resume analyzer</title>
+    <link rel="icon" href="mark.svg" />
+    <link
+      rel="preload"
+      href="manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        document.documentElement.classList.toggle(
+          "dark",
+          localStorage.getItem("resumeiq-theme") === "dark",
+        );
+      } catch {}
+    </script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div id="root">
+      <p role="status" style="margin: auto; padding: 40px">Opening ResumeIQ…</p>
+    </div>
+    <noscript>Enable JavaScript to use ResumeIQ.</noscript>
+  </body>
+</html>
