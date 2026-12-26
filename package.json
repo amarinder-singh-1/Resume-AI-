@@ -1,0 +1,23 @@
+{
+  "name": "resumeiq",
+  "version": "5.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node src/assets.cjs && npm run css && npm run js",
+    "css": "tailwindcss -i src/style.css -o web/style.css --minify",
+    "js": "esbuild src/main.jsx --bundle --minify --target=es2020 --outfile=web/app.js --legal-comments=linked",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0",
+    "chart.js": "4.4.7",
+    "@fontsource-variable/manrope": "5.2.5"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17",
+    "esbuild": "0.25.5",
+    "@playwright/test": "1.51.1"
+  }
+}
